@@ -1,0 +1,6 @@
+{
+  "name": "Empty Can Games",
+  "description": "Solo dev studio by Michael Förtsch on itch.io — experimental retro arcade games built with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

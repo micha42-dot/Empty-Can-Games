@@ -1,11 +1,14 @@
-<div align="center">
+# Empty Can Games
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Official website of **Empty Can Games** — solo dev studio by Michael Förtsch.
 
-  <h1>Built with AI Studio</h2>
+## GitHub Pages Deployment
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This repository is pre-configured for automated deployment to GitHub Pages via GitHub Actions (`.github/workflows/deploy.yml`).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Quick Start
 
-</div>
+1. Push this repository to GitHub.
+2. Go to your GitHub repository **Settings** > **Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Push any update to `main` or `master` to trigger the automated build and deployment.
