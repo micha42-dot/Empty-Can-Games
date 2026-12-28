@@ -464,16 +464,26 @@ export default function App() {
             </div>
           </div>
 
-          <a
-            href={STUDIO_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 font-mono text-xs text-[#9A9A94] transition-colors hover:text-white"
-          >
-            <ItchLogo className="h-3.5 w-3.5 text-[#FA5C5C]" />
-            <span>itch.io</span>
-            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </a>
+          <div className="flex flex-col items-start sm:items-end gap-1.5">
+            <a
+              href={STUDIO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-mono text-xs text-[#9A9A94] transition-colors hover:text-white"
+            >
+              <ItchLogo className="h-3.5 w-3.5 text-[#FA5C5C]" />
+              <span>itch.io</span>
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+            <a
+              href="https://michaelfoertsch.de/impressum.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono text-xs text-[#9A9A94] transition-colors hover:text-white"
+            >
+              Impressum
+            </a>
+          </div>
         </div>
       </footer>
 
